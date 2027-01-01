@@ -18,3 +18,4 @@ def get_last_n_items(items, n):
 if __name__ == "__main__":
     sample = [10, 20, 30, 40, 50]
     print(get_last_n_items(sample, 3))
+    
