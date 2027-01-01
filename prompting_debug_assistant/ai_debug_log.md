@@ -16,7 +16,7 @@
 **Alternative Fixes Tested**: Tested `try/except ZeroDivisionError` vs. an explicit `if len(grades) == 0: return 0` check. The explicit check is cleaner and easier to read.
 **Result**: Fix works as expected. Empty lists safely return `0` without crashing, while `[85, 90, 78]` returns `84.33`.
 
-## Bug 4 - bug4.cpp
+## Bug 6 - bug6.cpp
 **AI Diagnosis**: Syntax error. Missing semicolon (`;`) at the end of the statement `maxVal = nums[i]` inside the `if` block, which prevents the C++ code from compiling.
 **Suggested Fix**: Add a semicolon at the end of the line: `maxVal = nums[i];`.
 **Alternative Fixes Tested**: None.

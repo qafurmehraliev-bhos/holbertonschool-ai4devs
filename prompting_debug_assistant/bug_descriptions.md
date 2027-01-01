@@ -1,4 +1,4 @@
-Bug 1 - bug1.py
+## Bug 1 - bug1.py
 **Intended Behavior**: Return the last `n` items of a list.
 **Issue Type**: Off-by-one error.
 **Notes**: `start_index` is calculated as `len(items) - n + 1`, which skips the first element of the expected slice and returns only `n - 1` items.
@@ -22,3 +22,8 @@ Bug 1 - bug1.py
 **Intended Behavior**: Sort an array of numbers in ascending order and return the sum of the two smallest numbers.
 **Issue Type**: Misuse of data types or libraries.
 **Notes**: Calling JavaScript's `Array.prototype.sort()` without a comparator function sorts elements alphabetically as strings (e.g., `"19"` comes before `"2"`), producing an incorrect sum.
+
+## Bug 6 - bug6.cpp
+**Intended Behavior**: Find and return the maximum integer in a vector.
+**Issue Type**: Syntax error.
+**Notes**: Missing a semicolon (`;`) after `maxVal = nums[i]`, preventing compilation.
