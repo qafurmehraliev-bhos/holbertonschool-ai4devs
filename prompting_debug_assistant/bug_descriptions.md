@@ -13,10 +13,10 @@
 **Issue Type**: Runtime exception.
 **Notes**: Raises a `ZeroDivisionError` when an empty list is passed because there is no check for `len(grades) == 0` before division.
 
-## Bug 4 - bug4.cpp
-**Intended Behavior**: Find and return the maximum integer in a vector.
+## Bug 4 - bug4.py
+**Intended Behavior**: Find and return the maximum integer in a list.
 **Issue Type**: Syntax error.
-**Notes**: Missing a semicolon (`;`) at the end of the statement `maxVal = nums[i]` inside the `if` block, preventing compilation.
+**Notes**: Missing a colon (`:`) at the end of the `if nums[i] > max_val` statement, preventing the script from running.
 
 ## Bug 5 - bug5.js
 **Intended Behavior**: Sort an array of numbers in ascending order and return the sum of the two smallest numbers.
