@@ -1,4 +1,4 @@
-## Bug 1 - bug1.py
+Bug 1 - bug1.py
 **Intended Behavior**: Return the last `n` items of a list.
 **Issue Type**: Off-by-one error.
 **Notes**: `start_index` is calculated as `len(items) - n + 1`, which skips the first element of the expected slice and returns only `n - 1` items.
